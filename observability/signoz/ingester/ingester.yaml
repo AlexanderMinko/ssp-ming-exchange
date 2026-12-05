@@ -113,7 +113,7 @@ processors:
     metrics_flush_interval: 60s
 receivers:
   # The apps' local JSON log files (one per service, written by the logback `local` profile). The operator chain
-  # is the one the EKS and kind agents run (07-signoz.tf), minus their container parser. Keep the three in step.
+  # is the one the EKS and kind agents run (platform/k8s-infra/values.yaml in the helm repo and ssp-ming-k8s-local), minus their container parser. Keep the three in step.
   filelog/apps:
     include:
     - /var/log/ssp-ming/*.json
